@@ -1,37 +1,106 @@
 ---
 ---
 
-$font-scale: 1.25;
+$font-scale: 1.15;
 $base-font-size: 16px * $font-scale;
+$base-line-height: 1.7;
+$base-font-family: ("Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+$base-font-weight: 400;
+$bold-font-weight: 700;
 
 @import "minima";
 
-/* --- Подключаем кастомные шрифты --- */
+/* --- Intel One Mono --- */
 @font-face {
-  font-family: "CormorantGaramond-Bold";
-  src: url("/assets/fonts/CormorantGaramond.ttf") format("truetype");
-  font-weight: bold;
+  font-family: "Intel One Mono";
+  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Light.ttf") format("truetype");
+  font-weight: 300;
   font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-  font-family: "CormorantGaramond-Regular";
-  src: url("/assets/fonts/CormorantGaramond.ttf") format("truetype");
-  font-weight: normal;
+  font-family: "Intel One Mono";
+  src: url("/assets/fonts/intel-one-mono/IntelOneMono-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Regular.ttf") format("truetype");
+  font-weight: 400;
   font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("/assets/fonts/intel-one-mono/IntelOneMono-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Intel One Mono";
+  src: url("/assets/fonts/intel-one-mono/IntelOneMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
 }
 
 /* --- Общие стили --- */
 body {
-  font-family: "CormorantGaramond-Regular", serif;
+  font-family: "Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 400;
+  line-height: $base-line-height;
   background-color: var(--color-bg);
   color: var(--color-text);
   margin: 0;
+  letter-spacing: -0.01em;
 }
 
 /* Заголовки, ссылки в меню, кнопки */
 h1, h2, h3, h4, h5, h6, a, .site-header a {
-  font-family: "CormorantGaramond-Bold", serif;
+  font-family: "Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.site-title {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.site-nav .page-link {
+  font-weight: 500;
+  letter-spacing: -0.01em;
 }
 
 /* --- Убираем верхнюю серую полоску в header --- */
@@ -127,14 +196,40 @@ img {
   margin: 40px 0;
 
   p {
-    font-size: 1.5em;
+    font-size: 1.25em;
+    font-weight: 400;
+    line-height: 1.5;
   }
 }
 
 /* --- Полный фид постов --- */
 .post {
   margin-bottom: 60px;
-  line-height: 1.6;
+  line-height: 1.7;
+}
+
+.post-header .post-title,
+.post-list .post-link,
+.page-heading {
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.post-content {
+  line-height: 1.7;
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.3;
+    margin-top: 1.4em;
+  }
+
+  p, li {
+    line-height: 1.7;
+  }
+
+  code, pre {
+    font-family: "Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
 }
 
 /* --- Спойлеры (details) --- */
@@ -147,7 +242,8 @@ details {
 
   summary {
     cursor: pointer;
-    font-family: "CormorantGaramond-Bold", serif;
+    font-family: "Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-weight: 700;
   }
 
   &[open] summary {
