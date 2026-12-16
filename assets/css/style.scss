@@ -4,72 +4,72 @@
 $font-scale: 1.15;
 $base-font-size: 16px * $font-scale;
 $base-line-height: 1.7;
-$base-font-family: ("Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+$base-font-family: ("IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
 $base-font-weight: 400;
 $bold-font-weight: 700;
 
 @import "minima";
 
-/* --- Intel One Mono --- */
+/* --- IBM Plex Mono --- */
 @font-face {
-  font-family: "Intel One Mono";
-  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Light.ttf") format("truetype");
+  font-family: "IBM Plex Mono";
+  src: url("/assets/fonts/ibm-plex-mono/IBMPlexMono-Light.woff2") format("woff2");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Intel One Mono";
-  src: url("/assets/fonts/intel-one-mono/IntelOneMono-LightItalic.ttf") format("truetype");
+  font-family: "IBM Plex Mono";
+  src: url("/assets/fonts/ibm-plex-mono/IBMPlexMono-LightItalic.woff2") format("woff2");
   font-weight: 300;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Intel One Mono";
-  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Regular.ttf") format("truetype");
+  font-family: "IBM Plex Mono";
+  src: url("/assets/fonts/ibm-plex-mono/IBMPlexMono-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Intel One Mono";
-  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Italic.ttf") format("truetype");
+  font-family: "IBM Plex Mono";
+  src: url("/assets/fonts/ibm-plex-mono/IBMPlexMono-Italic.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Intel One Mono";
-  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Medium.ttf") format("truetype");
+  font-family: "IBM Plex Mono";
+  src: url("/assets/fonts/ibm-plex-mono/IBMPlexMono-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Intel One Mono";
-  src: url("/assets/fonts/intel-one-mono/IntelOneMono-MediumItalic.ttf") format("truetype");
+  font-family: "IBM Plex Mono";
+  src: url("/assets/fonts/ibm-plex-mono/IBMPlexMono-MediumItalic.woff2") format("woff2");
   font-weight: 500;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Intel One Mono";
-  src: url("/assets/fonts/intel-one-mono/IntelOneMono-Bold.ttf") format("truetype");
+  font-family: "IBM Plex Mono";
+  src: url("/assets/fonts/ibm-plex-mono/IBMPlexMono-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Intel One Mono";
-  src: url("/assets/fonts/intel-one-mono/IntelOneMono-BoldItalic.ttf") format("truetype");
+  font-family: "IBM Plex Mono";
+  src: url("/assets/fonts/ibm-plex-mono/IBMPlexMono-BoldItalic.woff2") format("woff2");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
@@ -77,7 +77,7 @@ $bold-font-weight: 700;
 
 /* --- Общие стили --- */
 body {
-  font-family: "Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-weight: 400;
   line-height: $base-line-height;
   background-color: var(--color-bg);
@@ -88,7 +88,7 @@ body {
 
 /* Заголовки, ссылки в меню, кнопки */
 h1, h2, h3, h4, h5, h6, a, .site-header a {
-  font-family: "Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -228,7 +228,7 @@ img {
   }
 
   code, pre {
-    font-family: "Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   }
 }
 
@@ -242,7 +242,7 @@ details {
 
   summary {
     cursor: pointer;
-    font-family: "Intel One Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-weight: 700;
   }
 
