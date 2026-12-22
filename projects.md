@@ -43,6 +43,20 @@ In 2025 I finally managed to complete Inktober – something I'd been circling f
 
 “PerDuck” is a weekly comic strip about an anthropomorphic, self-igniting duck. Whenever something irritates him, he spontaneously bursts into flames, turning everyday situations into chaotic and absurd spectacles. Set in provincial Russia in the years before the pandemic, the comic captures the quirks of small-town life, the frustrations of the mundane, and the humor hidden in ordinary moments. The series is a collaboration with writer Alexey Platon, whose sharp scripts bring wit and situational comedy to each strip, while I handle the illustrations, bringing PerDuck’s explosive personality to life. Each installment combines humor, social observation, and a touch of unpredictability, making the familiar world feel unexpectedly extraordinary.
 
+## Game Development
+
+Game development is where my comics and video instincts meet interaction. I care less about spectacle systems and more about mood, pacing, and the feeling that a place was already alive before you touched it. Most of what I build stays small on purpose: one idea, one atmosphere, and enough restraint that the player has room to notice what is wrong.
+
+### INCREMENT
+
+<div class="image-row">
+  <img src="/img/increment_cover.jpeg" alt="INCREMENT">
+</div>
+
+INCREMENT is a spatial puzzle with a dark atmosphere and a creepy plot. You move through locked spaces, find fragments of your memory and get almost no explanation along the way. It is a minimal game on the surface and a heavier one underneath — sparse, textured, and paced like a place exploration. I started it in 2019 and released it in 2026 for Windows, macOS and Linux, solo, under WILD WAFFLE.
+
+[Download on itch.io](https://wildwaffle.itch.io/increment){: .file-link }
+
 ## Filmmaking
 
 My videos range from short films to experimental cinematic videos and vlogs, but they always focused on storytelling and visual texture. You can explore most of my work on my YouTube channel, where I share highlights of my experiments with framing, pacing, and mood. The video section is about capturing moments and ideas, experimenting with timing, lighting, and aesthetic grain, and sharing the creative journey.
@@ -50,12 +64,6 @@ My videos range from short films to experimental cinematic videos and vlogs, but
 <iframe class="youtube" src="https://www.youtube.com/embed/P0_pPoH94xs" allowfullscreen></iframe> <!-- SCENT -->
 <iframe class="youtube" src="https://www.youtube.com/embed/E1Ubze3C9-U" allowfullscreen></iframe> <!-- THE FINAL PLATFORM -->
 <iframe class="youtube" src="https://www.youtube.com/embed/5JCh5nbK8mk" allowfullscreen></iframe> <!-- LAST WATERLINE -->
-
-<!-- ## Game Development
-
-I build interactive experiences that explore mechanics and storytelling. My game project **Increment** focuses on [short description, e.g., minimalist strategy with narrative elements].  
-
-The goal is to make players engage with subtle mechanics and visual texture, creating a tangible and immersive feel even in a simple digital environment. -->
 
 ## Podcast
 
